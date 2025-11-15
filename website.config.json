@@ -1,14 +1,14 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
+    "name": "Hong Kong Institute of Hypnotherapy",
+    "tagline": "Professional Hypnotherapy Certification & Training",
+    "description": "Leading professional association of experienced hypnotherapists providing certified hypnotherapist courses in Hong Kong. Transform lives through evidence-based hypnotherapy training.",
+    "ogImage": "/hero-background-BkE9g.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
-      "address": ""
+      "email": "info@hkih.org",
+      "company": "Hong Kong Institute of Hypnotherapy",
+      "address": "Hong Kong"
     },
     "legal": {
       "privacyPolicy": "/privacy",
@@ -16,6 +16,6 @@
     }
   },
   "theme": {
-    "defaultTheme": "dark"
+    "defaultTheme": "light"
   }
 }
