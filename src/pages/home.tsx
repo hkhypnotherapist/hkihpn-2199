@@ -24,10 +24,6 @@ export default function Home() {
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img src="/logo01removebgpreview.png" alt="HKIH Logo" className="h-12" />
-            <div className="hidden md:block">
-              <h1 className="text-lg font-semibold text-foreground">Hong Kong Institute of Hypnotherapy</h1>
-              <p className="text-xs text-muted-foreground">Professional Certification & Training</p>
-            </div>
           </div>
           <nav className="hidden md:flex items-center gap-6">
             <a href="#about" className="text-sm text-foreground/80 hover:text-foreground transition-colors">About</a>
