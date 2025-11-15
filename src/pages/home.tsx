@@ -32,7 +32,6 @@ export default function Home() {
           <nav className="hidden md:flex items-center gap-6">
             <a href="#about" className="text-sm text-foreground/80 hover:text-foreground transition-colors">About</a>
             <a href="#courses" className="text-sm text-foreground/80 hover:text-foreground transition-colors">Courses</a>
-            <a href="#instructors" className="text-sm text-foreground/80 hover:text-foreground transition-colors">Instructors</a>
             <a href="#testimonials" className="text-sm text-foreground/80 hover:text-foreground transition-colors">Testimonials</a>
             <a href="#contact" className="text-sm text-foreground/80 hover:text-foreground transition-colors">Contact</a>
           </nav>
@@ -360,67 +359,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="instructors" className="py-20 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <div className="text-center space-y-4 mb-12">
-            <div className="inline-block px-4 py-2 bg-[#1e40af]/10 border border-[#1e40af]/20 rounded-full">
-              <span className="text-[#1e40af] text-sm font-medium">Our Team</span>
-            </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground">
-              Learn from the Masters
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Our faculty comprises internationally recognized hypnotherapists with extensive clinical experience.
-            </p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-8">
-            {[
-              {
-                name: "Dr. Michael Tam",
-                title: "Clinical Director & Lead Instructor",
-                credentials: "PhD, DCH, MNCH",
-                image: "/instructor-portrait-jbP5R.png",
-                bio: "25+ years of clinical practice specializing in trauma resolution and pain management.",
-              },
-              {
-                name: "Dr. Patricia Lee",
-                title: "Senior Instructor",
-                credentials: "MD, DipHyp, FBSCH",
-                image: "/instructor-portrait-jbP5R.png",
-                bio: "Integrative medicine specialist with focus on stress-related disorders and psychosomatic conditions.",
-              },
-              {
-                name: "James Huang",
-                title: "Advanced Practitioner Instructor",
-                credentials: "MA, CHt, IACT",
-                image: "/instructor-portrait-jbP5R.png",
-                bio: "Expert in sports performance hypnosis and cognitive behavioral hypnotherapy techniques.",
-              },
-            ].map((instructor, index) => (
-              <Card key={index} className="overflow-hidden hover:shadow-xl transition-shadow">
-                <div className="h-64 overflow-hidden bg-muted">
-                  <img 
-                    src={instructor.image} 
-                    alt={instructor.name} 
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <CardHeader>
-                  <CardTitle className="text-xl">{instructor.name}</CardTitle>
-                  <CardDescription className="text-[#1e40af] font-medium">
-                    {instructor.title}
-                  </CardDescription>
-                  <p className="text-sm text-muted-foreground">{instructor.credentials}</p>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-sm text-muted-foreground">{instructor.bio}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section id="contact" className="py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-5xl mx-auto">
@@ -526,7 +464,6 @@ export default function Home() {
               <ul className="space-y-2">
                 <li><a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">About Us</a></li>
                 <li><a href="#courses" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Courses</a></li>
-                <li><a href="#instructors" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Instructors</a></li>
                 <li><a href="#testimonials" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Testimonials</a></li>
               </ul>
             </div>
